@@ -11,8 +11,8 @@ package swapNodeInPairs;
  * }
  * Input: head = [1,2,3,4]
  *
- * Output: [2,1,4,3]
- */
+ * Output: [2,1,4,3] [4,6,7]
+ */ 
 
 class Solution {
     public ListNode swapPairs(ListNode head) {
@@ -22,5 +22,8 @@ class Solution {
         node.next = head;
         return node;
 
+        4h
+            hn6
+                nn 3
     }
 }
