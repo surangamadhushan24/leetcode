@@ -14,6 +14,8 @@
 ### [Swap Nodes in Pairs](https://leetcode.com/problems/swap-nodes-in-pairs/)
 ### [same tree](https://leetcode.com/problems/same-tree/description/)
 ### [binary tree level order traversal](https://leetcode.com/problems/binary-tree-level-order-traversal/)
+### [valid-palindrome](https://leetcode.com/problems/valid-palindrome/description/)
+### [subtree of another tree](https://leetcode.com/problems/subtree-of-another-tree/description/)
 
 
 
